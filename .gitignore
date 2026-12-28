@@ -1,0 +1,8 @@
+# Only intentionally selected portfolio documents belong in this repository.
+/*
+!/.gitignore
+!/README.md
+!/reading-guide.md
+!/reports/
+/reports/*
+!/reports/01-volume-and-reversals.md
