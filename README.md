@@ -10,6 +10,18 @@ The first study asks whether relative trading volume helps distinguish temporary
 
 [Read the research report](reports/01-volume-and-reversals.md) · [Explore the four-paper reading guide](reading-guide.md)
 
+## Studies 02 and 03 · Can a stronger close predict a rebound?
+
+A recovery before the close has already happened by the time a closing-price signal becomes available. I tested whether it predicted a further rebound, then examined how quickly a portfolio should respond to a closing discount.
+
+[Read the sell-off and closing-price studies](reports/02-03-selloffs-and-closing-prices.md)
+
+## Study 04 · Why did the highest Sharpe ratio fail a portfolio check?
+
+I combined options information with the closing-price study. A single day of concentrated exposure and a separate test on liquid stocks changed which candidate I took forward. The final candidate passed the historical checks and was submitted for evaluation.
+
+[Read the options and liquidity study](reports/04-options-and-liquidity.md)
+
 ## Research approach
 
 1. Write down two explanations for the same observation.
