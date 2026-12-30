@@ -22,6 +22,12 @@ I combined options information with the closing-price study. A single day of con
 
 [Read the options and liquidity study](reports/04-options-and-liquidity.md)
 
+## Study 05 · When should a stock catch up with its peers?
+
+A question about Visa and Mastercard led to 16 simulations of peer-relative reversals. Adjusting for each stock’s usual volatility helped. Adding earnings news reduced overlap with an earlier submission, but performance weakened in the reserved year.
+
+[Read the peer reversal study](reports/05-peer-reversals.md)
+
 ## Research approach
 
 1. Write down two explanations for the same observation.
