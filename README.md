@@ -28,6 +28,12 @@ A question about Visa and Mastercard led to 16 simulations of peer-relative reve
 
 [Read the peer reversal study](reports/05-peer-reversals.md)
 
+## Study 06 · Do improving earnings predict better stock returns?
+
+An eight-company event study and a separate post-earnings simulation led me to retire this idea. I traced a surprisingly narrow portfolio to a requirement that two earnings databases agree on the same day. Using one source broadened coverage, but turnover and drawdown increased.
+
+[Read the earnings and data coverage study](reports/06-earnings-and-coverage.md)
+
 ## Research approach
 
 1. Write down two explanations for the same observation.
