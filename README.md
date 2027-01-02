@@ -34,6 +34,12 @@ An eight-company event study and a separate post-earnings simulation led me to r
 
 [Read the earnings and data coverage study](reports/06-earnings-and-coverage.md)
 
+## Study 07 · Do suppliers react late to news about their customers?
+
+I found that a customer basket showing zero returns could still trigger a trade when the supplier’s industry moved. I tested whether customer information helped on a better-covered sample. A separate strategy passed the historical checks, but its reserved-year return fell by about half.
+
+[Read the customer and supplier study](reports/07-customers-and-suppliers.md)
+
 ## Research approach
 
 1. Write down two explanations for the same observation.
